@@ -1,0 +1,18 @@
+# SolidWorks temporary, backup, and recovery files
+*.bak
+~$*
+*.sldprt~
+*.sldasm~
+*.slddrw~
+*.swp
+*.tmp
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor metadata
+.idea/
+.vscode/
+*.code-workspace

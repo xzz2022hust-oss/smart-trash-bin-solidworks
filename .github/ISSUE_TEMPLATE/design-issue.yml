@@ -1,0 +1,48 @@
+name: Design issue / 设计问题
+description: Report a CAD reference, interference, manufacturability, or safety issue
+title: "[Design]: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 类型
+      options:
+        - Broken reference / 引用丢失
+        - Interference or motion / 干涉或运动问题
+        - Manufacturing or tolerance / 制造或公差
+        - Safety / 安全
+        - Documentation / 文档
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Affected file path / 涉及文件
+      placeholder: 垃圾桶设计/垃圾桶/垃圾桶.SLDASM
+    validations:
+      required: true
+  - type: input
+    id: cad-version
+    attributes:
+      label: CAD software and version / CAD 软件及版本
+      placeholder: SolidWorks 2024 SP5
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / 问题描述
+      description: Include errors, screenshots, dimensions, and reproduction steps when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-fix
+    attributes:
+      label: Proposed fix / 建议方案
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation / 安全确认
+      options:
+        - label: I have clearly identified any pinch, crush, electrical, or structural hazard involved. / 我已明确标出涉及的夹伤、压伤、电气或结构风险。
